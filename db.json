@@ -1,0 +1,138 @@
+{
+	"products": [
+		{
+			"id": 1,
+			"name": "Wired Mouse BD",
+			"price": 1,
+			"category": "Electronics",
+			"stock": 25,
+			"rating": 4.3,
+			"brand": "Logitech",
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 2,
+			"name": "Mechanical Keyboard RGB",
+			"price": 3200,
+			"category": "Electronics",
+			"stock": 12,
+			"rating": 4.7,
+			"brand": "Redragon",
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 3,
+			"name": "Running Shoes",
+			"price": 2500,
+			"category": "Fashion",
+			"stock": 18,
+			"rating": 4.2,
+			"brand": "Nike",
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 4,
+			"name": "Smart Watch",
+			"price": 5500,
+			"category": "Electronics",
+			"stock": 10,
+			"rating": 4.5,
+			"brand": "Xiaomi",
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 5,
+			"name": "Backpack",
+			"price": 1200,
+			"category": "Accessories",
+			"stock": 30,
+			"rating": 4.1,
+			"brand": "American Tourister",
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 6,
+			"name": "Bluetooth Speaker",
+			"price": 1800,
+			"category": "Electronics",
+			"stock": 20,
+			"rating": 4.4,
+			"brand": "JBL",
+			"image": "https://via.placeholder.com/150"
+		}
+	],
+	"books": [
+		{
+			"id": 1,
+			"title": "Atomic Habits",
+			"author": "James Clear",
+			"price": 450,
+			"category": "Self Development",
+			"stock": 20,
+			"rating": 4.8,
+			"language": "English",
+			"pages": 320,
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 2,
+			"title": "Rich Dad Poor Dad",
+			"author": "Robert Kiyosaki",
+			"price": 400,
+			"category": "Finance",
+			"stock": 15,
+			"rating": 4.6,
+			"language": "English",
+			"pages": 336,
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 3,
+			"title": "The Psychology of Money",
+			"author": "Morgan Housel",
+			"price": 500,
+			"category": "Finance",
+			"stock": 18,
+			"rating": 4.7,
+			"language": "English",
+			"pages": 256,
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 4,
+			"title": "Ikigai",
+			"author": "Héctor García",
+			"price": 350,
+			"category": "Self Development",
+			"stock": 22,
+			"rating": 4.5,
+			"language": "English",
+			"pages": 208,
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 5,
+			"title": "Harry Potter and the Sorcerer's Stone",
+			"author": "J.K. Rowling",
+			"price": 600,
+			"category": "Fiction",
+			"stock": 10,
+			"rating": 4.9,
+			"language": "English",
+			"pages": 309,
+			"image": "https://via.placeholder.com/150"
+		},
+		{
+			"id": 6,
+			"title": "Think and Grow Rich",
+			"author": "Napoleon Hill",
+			"price": 380,
+			"category": "Self Development",
+			"stock": 17,
+			"rating": 4.4,
+			"language": "English",
+			"pages": 238,
+			"image": "https://via.placeholder.com/150"
+		}
+	]
+}
